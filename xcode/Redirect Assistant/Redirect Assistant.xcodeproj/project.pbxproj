@@ -1,0 +1,993 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DF29DC442F509DB40080AA9F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF29DC432F509DB40080AA9F /* AppDelegate.swift */; };
+		DF29DC462F509DB40080AA9F /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF29DC452F509DB40080AA9F /* SceneDelegate.swift */; };
+		DF29DC492F509DB40080AA9F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC472F509DB40080AA9F /* LaunchScreen.storyboard */; };
+		DF29DC4C2F509DB40080AA9F /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC4A2F509DB40080AA9F /* Main.storyboard */; };
+		DF29DC552F509DB40080AA9F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF29DC542F509DB40080AA9F /* AppDelegate.swift */; };
+		DF29DC582F509DB40080AA9F /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC562F509DB40080AA9F /* Main.storyboard */; };
+		DF29DC5F2F509DB40080AA9F /* Redirect Assistant Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = DF29DC5E2F509DB40080AA9F /* Redirect Assistant Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DF29DC692F509DB40080AA9F /* Redirect Assistant Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = DF29DC682F509DB40080AA9F /* Redirect Assistant Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DF29DC6E2F509DB40080AA9F /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC332F509DB30080AA9F /* Main.html */; };
+		DF29DC6F2F509DB40080AA9F /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC332F509DB30080AA9F /* Main.html */; };
+		DF29DC702F509DB40080AA9F /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC352F509DB30080AA9F /* Icon.png */; };
+		DF29DC712F509DB40080AA9F /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC352F509DB30080AA9F /* Icon.png */; };
+		DF29DC722F509DB40080AA9F /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC362F509DB30080AA9F /* Style.css */; };
+		DF29DC732F509DB40080AA9F /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC362F509DB30080AA9F /* Style.css */; };
+		DF29DC742F509DB40080AA9F /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC372F509DB30080AA9F /* Script.js */; };
+		DF29DC752F509DB40080AA9F /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC372F509DB30080AA9F /* Script.js */; };
+		DF29DC762F509DB40080AA9F /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF29DC382F509DB30080AA9F /* ViewController.swift */; };
+		DF29DC772F509DB40080AA9F /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF29DC382F509DB30080AA9F /* ViewController.swift */; };
+		DF29DC782F509DB40080AA9F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC392F509DB40080AA9F /* Assets.xcassets */; };
+		DF29DC792F509DB40080AA9F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC392F509DB40080AA9F /* Assets.xcassets */; };
+		DF29DC7A2F509DB40080AA9F /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF29DC3B2F509DB40080AA9F /* SafariWebExtensionHandler.swift */; };
+		DF29DC7B2F509DB40080AA9F /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF29DC3B2F509DB40080AA9F /* SafariWebExtensionHandler.swift */; };
+		DF29DC932F509DB50080AA9F /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC8D2F509DB50080AA9F /* background.js */; };
+		DF29DC942F509DB50080AA9F /* images in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC8E2F509DB50080AA9F /* images */; };
+		DF29DC952F509DB50080AA9F /* rules.json in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC8F2F509DB50080AA9F /* rules.json */; };
+		DF29DC962F509DB50080AA9F /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC902F509DB50080AA9F /* manifest.json */; };
+		DF29DC972F509DB50080AA9F /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC912F509DB50080AA9F /* _locales */; };
+		DF29DC982F509DB50080AA9F /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC922F509DB50080AA9F /* content.js */; };
+		DF29DC992F509DB50080AA9F /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC8D2F509DB50080AA9F /* background.js */; };
+		DF29DC9A2F509DB50080AA9F /* images in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC8E2F509DB50080AA9F /* images */; };
+		DF29DC9B2F509DB50080AA9F /* rules.json in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC8F2F509DB50080AA9F /* rules.json */; };
+		DF29DC9C2F509DB50080AA9F /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC902F509DB50080AA9F /* manifest.json */; };
+		DF29DC9D2F509DB50080AA9F /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC912F509DB50080AA9F /* _locales */; };
+		DF29DC9E2F509DB50080AA9F /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = DF29DC922F509DB50080AA9F /* content.js */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DF29DC602F509DB40080AA9F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DF29DC2D2F509DB30080AA9F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DF29DC5D2F509DB40080AA9F;
+			remoteInfo = "Redirect Assistant Extension (iOS)";
+		};
+		DF29DC6A2F509DB40080AA9F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DF29DC2D2F509DB30080AA9F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DF29DC672F509DB40080AA9F;
+			remoteInfo = "Redirect Assistant Extension (macOS)";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		DF29DC812F509DB40080AA9F /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				DF29DC5F2F509DB40080AA9F /* Redirect Assistant Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF29DC882F509DB40080AA9F /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				DF29DC692F509DB40080AA9F /* Redirect Assistant Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		DF29DC342F509DB30080AA9F /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		DF29DC352F509DB30080AA9F /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		DF29DC362F509DB30080AA9F /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		DF29DC372F509DB30080AA9F /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		DF29DC382F509DB30080AA9F /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		DF29DC392F509DB40080AA9F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DF29DC3B2F509DB40080AA9F /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		DF29DC402F509DB40080AA9F /* Redirect Assistant.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Redirect Assistant.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DF29DC432F509DB40080AA9F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		DF29DC452F509DB40080AA9F /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		DF29DC482F509DB40080AA9F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		DF29DC4B2F509DB40080AA9F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		DF29DC4D2F509DB40080AA9F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DF29DC522F509DB40080AA9F /* Redirect Assistant.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Redirect Assistant.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DF29DC542F509DB40080AA9F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		DF29DC572F509DB40080AA9F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		DF29DC592F509DB40080AA9F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DF29DC5E2F509DB40080AA9F /* Redirect Assistant Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Redirect Assistant Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DF29DC632F509DB40080AA9F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DF29DC682F509DB40080AA9F /* Redirect Assistant Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Redirect Assistant Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DF29DC6D2F509DB40080AA9F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DF29DC8D2F509DB50080AA9F /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = Resources/background.js; sourceTree = "<group>"; };
+		DF29DC8E2F509DB50080AA9F /* images */ = {isa = PBXFileReference; lastKnownFileType = folder; name = images; path = Resources/images; sourceTree = "<group>"; };
+		DF29DC8F2F509DB50080AA9F /* rules.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = rules.json; path = Resources/rules.json; sourceTree = "<group>"; };
+		DF29DC902F509DB50080AA9F /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = Resources/manifest.json; sourceTree = "<group>"; };
+		DF29DC912F509DB50080AA9F /* _locales */ = {isa = PBXFileReference; lastKnownFileType = folder; name = _locales; path = Resources/_locales; sourceTree = "<group>"; };
+		DF29DC922F509DB50080AA9F /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = content.js; path = Resources/content.js; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DF29DC3D2F509DB40080AA9F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF29DC4F2F509DB40080AA9F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF29DC5B2F509DB40080AA9F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF29DC652F509DB40080AA9F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DF29DC2C2F509DB30080AA9F = {
+			isa = PBXGroup;
+			children = (
+				DF29DC312F509DB30080AA9F /* Shared (App) */,
+				DF29DC3A2F509DB40080AA9F /* Shared (Extension) */,
+				DF29DC422F509DB40080AA9F /* iOS (App) */,
+				DF29DC532F509DB40080AA9F /* macOS (App) */,
+				DF29DC622F509DB40080AA9F /* iOS (Extension) */,
+				DF29DC6C2F509DB40080AA9F /* macOS (Extension) */,
+				DF29DC412F509DB40080AA9F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DF29DC312F509DB30080AA9F /* Shared (App) */ = {
+			isa = PBXGroup;
+			children = (
+				DF29DC382F509DB30080AA9F /* ViewController.swift */,
+				DF29DC392F509DB40080AA9F /* Assets.xcassets */,
+				DF29DC322F509DB30080AA9F /* Resources */,
+			);
+			path = "Shared (App)";
+			sourceTree = "<group>";
+		};
+		DF29DC322F509DB30080AA9F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				DF29DC332F509DB30080AA9F /* Main.html */,
+				DF29DC352F509DB30080AA9F /* Icon.png */,
+				DF29DC362F509DB30080AA9F /* Style.css */,
+				DF29DC372F509DB30080AA9F /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		DF29DC3A2F509DB40080AA9F /* Shared (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				DF29DC8C2F509DB50080AA9F /* Resources */,
+				DF29DC3B2F509DB40080AA9F /* SafariWebExtensionHandler.swift */,
+			);
+			path = "Shared (Extension)";
+			sourceTree = "<group>";
+		};
+		DF29DC412F509DB40080AA9F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DF29DC402F509DB40080AA9F /* Redirect Assistant.app */,
+				DF29DC522F509DB40080AA9F /* Redirect Assistant.app */,
+				DF29DC5E2F509DB40080AA9F /* Redirect Assistant Extension.appex */,
+				DF29DC682F509DB40080AA9F /* Redirect Assistant Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DF29DC422F509DB40080AA9F /* iOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				DF29DC432F509DB40080AA9F /* AppDelegate.swift */,
+				DF29DC452F509DB40080AA9F /* SceneDelegate.swift */,
+				DF29DC472F509DB40080AA9F /* LaunchScreen.storyboard */,
+				DF29DC4A2F509DB40080AA9F /* Main.storyboard */,
+				DF29DC4D2F509DB40080AA9F /* Info.plist */,
+			);
+			path = "iOS (App)";
+			sourceTree = "<group>";
+		};
+		DF29DC532F509DB40080AA9F /* macOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				DF29DC542F509DB40080AA9F /* AppDelegate.swift */,
+				DF29DC562F509DB40080AA9F /* Main.storyboard */,
+				DF29DC592F509DB40080AA9F /* Info.plist */,
+			);
+			path = "macOS (App)";
+			sourceTree = "<group>";
+		};
+		DF29DC622F509DB40080AA9F /* iOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				DF29DC632F509DB40080AA9F /* Info.plist */,
+			);
+			path = "iOS (Extension)";
+			sourceTree = "<group>";
+		};
+		DF29DC6C2F509DB40080AA9F /* macOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				DF29DC6D2F509DB40080AA9F /* Info.plist */,
+			);
+			path = "macOS (Extension)";
+			sourceTree = "<group>";
+		};
+		DF29DC8C2F509DB50080AA9F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				DF29DC8D2F509DB50080AA9F /* background.js */,
+				DF29DC8E2F509DB50080AA9F /* images */,
+				DF29DC8F2F509DB50080AA9F /* rules.json */,
+				DF29DC902F509DB50080AA9F /* manifest.json */,
+				DF29DC912F509DB50080AA9F /* _locales */,
+				DF29DC922F509DB50080AA9F /* content.js */,
+			);
+			name = Resources;
+			path = "Shared (Extension)";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DF29DC3F2F509DB40080AA9F /* Redirect Assistant (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DF29DC822F509DB40080AA9F /* Build configuration list for PBXNativeTarget "Redirect Assistant (iOS)" */;
+			buildPhases = (
+				DF29DC3C2F509DB40080AA9F /* Sources */,
+				DF29DC3D2F509DB40080AA9F /* Frameworks */,
+				DF29DC3E2F509DB40080AA9F /* Resources */,
+				DF29DC812F509DB40080AA9F /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DF29DC612F509DB40080AA9F /* PBXTargetDependency */,
+			);
+			name = "Redirect Assistant (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "Redirect Assistant (iOS)";
+			productReference = DF29DC402F509DB40080AA9F /* Redirect Assistant.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DF29DC512F509DB40080AA9F /* Redirect Assistant (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DF29DC892F509DB40080AA9F /* Build configuration list for PBXNativeTarget "Redirect Assistant (macOS)" */;
+			buildPhases = (
+				DF29DC4E2F509DB40080AA9F /* Sources */,
+				DF29DC4F2F509DB40080AA9F /* Frameworks */,
+				DF29DC502F509DB40080AA9F /* Resources */,
+				DF29DC882F509DB40080AA9F /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DF29DC6B2F509DB40080AA9F /* PBXTargetDependency */,
+			);
+			name = "Redirect Assistant (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "Redirect Assistant (macOS)";
+			productReference = DF29DC522F509DB40080AA9F /* Redirect Assistant.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DF29DC5D2F509DB40080AA9F /* Redirect Assistant Extension (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DF29DC7E2F509DB40080AA9F /* Build configuration list for PBXNativeTarget "Redirect Assistant Extension (iOS)" */;
+			buildPhases = (
+				DF29DC5A2F509DB40080AA9F /* Sources */,
+				DF29DC5B2F509DB40080AA9F /* Frameworks */,
+				DF29DC5C2F509DB40080AA9F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Redirect Assistant Extension (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "Redirect Assistant Extension (iOS)";
+			productReference = DF29DC5E2F509DB40080AA9F /* Redirect Assistant Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		DF29DC672F509DB40080AA9F /* Redirect Assistant Extension (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DF29DC852F509DB40080AA9F /* Build configuration list for PBXNativeTarget "Redirect Assistant Extension (macOS)" */;
+			buildPhases = (
+				DF29DC642F509DB40080AA9F /* Sources */,
+				DF29DC652F509DB40080AA9F /* Frameworks */,
+				DF29DC662F509DB40080AA9F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Redirect Assistant Extension (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "Redirect Assistant Extension (macOS)";
+			productReference = DF29DC682F509DB40080AA9F /* Redirect Assistant Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DF29DC2D2F509DB30080AA9F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					DF29DC3F2F509DB40080AA9F = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					DF29DC512F509DB40080AA9F = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					DF29DC5D2F509DB40080AA9F = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					DF29DC672F509DB40080AA9F = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = DF29DC302F509DB30080AA9F /* Build configuration list for PBXProject "Redirect Assistant" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DF29DC2C2F509DB30080AA9F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DF29DC412F509DB40080AA9F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DF29DC3F2F509DB40080AA9F /* Redirect Assistant (iOS) */,
+				DF29DC512F509DB40080AA9F /* Redirect Assistant (macOS) */,
+				DF29DC5D2F509DB40080AA9F /* Redirect Assistant Extension (iOS) */,
+				DF29DC672F509DB40080AA9F /* Redirect Assistant Extension (macOS) */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DF29DC3E2F509DB40080AA9F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF29DC702F509DB40080AA9F /* Icon.png in Resources */,
+				DF29DC492F509DB40080AA9F /* LaunchScreen.storyboard in Resources */,
+				DF29DC6E2F509DB40080AA9F /* Main.html in Resources */,
+				DF29DC742F509DB40080AA9F /* Script.js in Resources */,
+				DF29DC782F509DB40080AA9F /* Assets.xcassets in Resources */,
+				DF29DC4C2F509DB40080AA9F /* Main.storyboard in Resources */,
+				DF29DC722F509DB40080AA9F /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF29DC502F509DB40080AA9F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF29DC712F509DB40080AA9F /* Icon.png in Resources */,
+				DF29DC732F509DB40080AA9F /* Style.css in Resources */,
+				DF29DC582F509DB40080AA9F /* Main.storyboard in Resources */,
+				DF29DC752F509DB40080AA9F /* Script.js in Resources */,
+				DF29DC792F509DB40080AA9F /* Assets.xcassets in Resources */,
+				DF29DC6F2F509DB40080AA9F /* Main.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF29DC5C2F509DB40080AA9F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF29DC9E2F509DB50080AA9F /* content.js in Resources */,
+				DF29DC9C2F509DB50080AA9F /* manifest.json in Resources */,
+				DF29DC9B2F509DB50080AA9F /* rules.json in Resources */,
+				DF29DC9A2F509DB50080AA9F /* images in Resources */,
+				DF29DC9D2F509DB50080AA9F /* _locales in Resources */,
+				DF29DC992F509DB50080AA9F /* background.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF29DC662F509DB40080AA9F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF29DC982F509DB50080AA9F /* content.js in Resources */,
+				DF29DC962F509DB50080AA9F /* manifest.json in Resources */,
+				DF29DC952F509DB50080AA9F /* rules.json in Resources */,
+				DF29DC942F509DB50080AA9F /* images in Resources */,
+				DF29DC972F509DB50080AA9F /* _locales in Resources */,
+				DF29DC932F509DB50080AA9F /* background.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DF29DC3C2F509DB40080AA9F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF29DC762F509DB40080AA9F /* ViewController.swift in Sources */,
+				DF29DC442F509DB40080AA9F /* AppDelegate.swift in Sources */,
+				DF29DC462F509DB40080AA9F /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF29DC4E2F509DB40080AA9F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF29DC772F509DB40080AA9F /* ViewController.swift in Sources */,
+				DF29DC552F509DB40080AA9F /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF29DC5A2F509DB40080AA9F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF29DC7A2F509DB40080AA9F /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF29DC642F509DB40080AA9F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF29DC7B2F509DB40080AA9F /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DF29DC612F509DB40080AA9F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DF29DC5D2F509DB40080AA9F /* Redirect Assistant Extension (iOS) */;
+			targetProxy = DF29DC602F509DB40080AA9F /* PBXContainerItemProxy */;
+		};
+		DF29DC6B2F509DB40080AA9F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DF29DC672F509DB40080AA9F /* Redirect Assistant Extension (macOS) */;
+			targetProxy = DF29DC6A2F509DB40080AA9F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		DF29DC332F509DB30080AA9F /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				DF29DC342F509DB30080AA9F /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		DF29DC472F509DB40080AA9F /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				DF29DC482F509DB40080AA9F /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		DF29DC4A2F509DB40080AA9F /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				DF29DC4B2F509DB40080AA9F /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		DF29DC562F509DB40080AA9F /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				DF29DC572F509DB40080AA9F /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		DF29DC7C2F509DB40080AA9F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DF29DC7D2F509DB40080AA9F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		DF29DC7F2F509DB40080AA9F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Redirect Assistant Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.constihofstetter.redirect-assistant.Extension";
+				PRODUCT_NAME = "Redirect Assistant Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DF29DC802F509DB40080AA9F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Redirect Assistant Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.constihofstetter.redirect-assistant.Extension";
+				PRODUCT_NAME = "Redirect Assistant Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DF29DC832F509DB40080AA9F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Redirect Assistant";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.constihofstetter.redirect-assistant";
+				PRODUCT_NAME = "Redirect Assistant";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DF29DC842F509DB40080AA9F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Redirect Assistant";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.constihofstetter.redirect-assistant";
+				PRODUCT_NAME = "Redirect Assistant";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DF29DC862F509DB40080AA9F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Redirect Assistant Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.constihofstetter.redirect-assistant.Extension";
+				PRODUCT_NAME = "Redirect Assistant Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DF29DC872F509DB40080AA9F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Redirect Assistant Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.constihofstetter.redirect-assistant.Extension";
+				PRODUCT_NAME = "Redirect Assistant Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		DF29DC8A2F509DB40080AA9F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Redirect Assistant";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.constihofstetter.redirect-assistant";
+				PRODUCT_NAME = "Redirect Assistant";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DF29DC8B2F509DB40080AA9F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Redirect Assistant";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.constihofstetter.redirect-assistant";
+				PRODUCT_NAME = "Redirect Assistant";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DF29DC302F509DB30080AA9F /* Build configuration list for PBXProject "Redirect Assistant" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DF29DC7C2F509DB40080AA9F /* Debug */,
+				DF29DC7D2F509DB40080AA9F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DF29DC7E2F509DB40080AA9F /* Build configuration list for PBXNativeTarget "Redirect Assistant Extension (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DF29DC7F2F509DB40080AA9F /* Debug */,
+				DF29DC802F509DB40080AA9F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DF29DC822F509DB40080AA9F /* Build configuration list for PBXNativeTarget "Redirect Assistant (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DF29DC832F509DB40080AA9F /* Debug */,
+				DF29DC842F509DB40080AA9F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DF29DC852F509DB40080AA9F /* Build configuration list for PBXNativeTarget "Redirect Assistant Extension (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DF29DC862F509DB40080AA9F /* Debug */,
+				DF29DC872F509DB40080AA9F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DF29DC892F509DB40080AA9F /* Build configuration list for PBXNativeTarget "Redirect Assistant (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DF29DC8A2F509DB40080AA9F /* Debug */,
+				DF29DC8B2F509DB40080AA9F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DF29DC2D2F509DB30080AA9F /* Project object */;
+}

@@ -1,0 +1,7 @@
+# Build output
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+.DS_Store
+tmp/

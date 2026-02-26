@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "Redirect Assistant",
+  "version": "1.0.0",
+  "description": "Redirects Reddit to Old Reddit, and X/Twitter to xcancel.com",
+
+  "permissions": [
+    "declarativeNetRequest",
+    "declarativeNetRequestWithHostAccess"
+  ],
+
+  "host_permissions": [
+    "*://reddit.com/*",
+    "*://www.reddit.com/*",
+    "*://x.com/*",
+    "*://www.x.com/*",
+    "*://twitter.com/*",
+    "*://www.twitter.com/*"
+  ],
+
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "redirect_rules",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+
+  "content_scripts": [
+    {
+      "js": ["content.js"],
+      "matches": [
+        "*://reddit.com/*",
+        "*://www.reddit.com/*",
+        "*://x.com/*",
+        "*://www.x.com/*",
+        "*://twitter.com/*",
+        "*://www.twitter.com/*"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "icons": {
+    "48": "images/icon-48.png",
+    "96": "images/icon-96.png",
+    "128": "images/icon-128.png"
+  }
+}
