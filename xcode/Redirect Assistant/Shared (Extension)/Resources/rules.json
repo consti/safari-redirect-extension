@@ -11,24 +11,18 @@
       }
     },
     "condition": {
-      "urlFilter": "||reddit.com",
-      "excludedRequestDomains": ["old.reddit.com"],
-      "resourceTypes": ["main_frame"]
-    }
-  },
-  {
-    "id": 2,
-    "priority": 1,
-    "action": {
-      "type": "redirect",
-      "redirect": {
-        "transform": {
-          "host": "old.reddit.com"
-        }
-      }
-    },
-    "condition": {
-      "urlFilter": "||www.reddit.com",
+      "regexFilter": "^https?://(?:www\\.)?reddit\\.com(?!/(?:(?:media|gallery|settings)\\b|r/\\w+/s/))([/#?].*)?$",
+      "requestDomains": ["reddit.com"],
+      "excludedRequestDomains": [
+        "old.reddit.com",
+        "i.reddit.com",
+        "preview.reddit.com",
+        "v.reddit.com",
+        "mod.reddit.com",
+        "oauth.reddit.com",
+        "gateway.reddit.com",
+        "chat.reddit.com"
+      ],
       "resourceTypes": ["main_frame"]
     }
   },
@@ -44,7 +38,7 @@
       }
     },
     "condition": {
-      "urlFilter": "||x.com",
+      "requestDomains": ["x.com"],
       "excludedRequestDomains": ["xcancel.com"],
       "resourceTypes": ["main_frame"]
     }
@@ -61,40 +55,8 @@
       }
     },
     "condition": {
-      "urlFilter": "||www.x.com",
-      "resourceTypes": ["main_frame"]
-    }
-  },
-  {
-    "id": 5,
-    "priority": 1,
-    "action": {
-      "type": "redirect",
-      "redirect": {
-        "transform": {
-          "host": "xcancel.com"
-        }
-      }
-    },
-    "condition": {
-      "urlFilter": "||twitter.com",
+      "requestDomains": ["twitter.com"],
       "excludedRequestDomains": ["xcancel.com"],
-      "resourceTypes": ["main_frame"]
-    }
-  },
-  {
-    "id": 6,
-    "priority": 1,
-    "action": {
-      "type": "redirect",
-      "redirect": {
-        "transform": {
-          "host": "xcancel.com"
-        }
-      }
-    },
-    "condition": {
-      "urlFilter": "||www.twitter.com",
       "resourceTypes": ["main_frame"]
     }
   }
